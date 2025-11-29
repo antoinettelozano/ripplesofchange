@@ -111,7 +111,7 @@
       background: rgba(255,255,255,0.95);
       box-shadow: 0 0 6px rgba(255,255,255,0.9);
       opacity: 0;
-      animation: twinkle 8s ease-in-out infinite;
+      animation: twinkle 3s ease-in-out infinite;
     }
 
     @keyframes twinkle {
@@ -214,6 +214,7 @@
         0 0 18px rgba(0,0,0,0.6),
         0 0 28px rgba(255,255,255,0.85);
       animation: messageFade 12s infinite;
+      color: #8d0c55;
     }
 
     @keyframes messageFade {
@@ -389,7 +390,7 @@
   for (let i = 0; i < 120; i++) {
     const s = document.createElement("div");
     s.className = "star";
-    const size = 1 + Math.random() * 2;
+    const size = 1 + Math.random() * 8;
     s.style.width = s.style.height = size + "px";
     s.style.left = Math.random() * 100 + "%";
     s.style.top = Math.random() * 100 + "%";
